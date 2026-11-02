@@ -1597,6 +1597,13 @@ kelasis	1	克拉西斯
 fengyudixiaobao	1	丰裕地下堡
 diersaiji	1	第2赛季
 zhianzhiyeder	1	至暗之夜第2赛季
+moshoushijiewuxian	1	魔兽世界无限
+moshouwuxian	1	魔兽无限
+wuxianfu	1	无限服
+shijiezhihedehuixiang	1	世界之核的回响
+wowforever	1	魔兽世界无限
+mishuowuxian	1	魔兽无限
+shijiezhidehuixiang	1	世界之核的回响
 abidisijiangjun	1	阿比迪斯将军
 abidisijiangjunderiji	1	阿比迪斯将军的日记
 abidisijiangjundetoulu	1	阿比迪斯将军的头颅

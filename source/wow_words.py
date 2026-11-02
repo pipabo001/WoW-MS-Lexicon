@@ -425,3 +425,11 @@ add("噬灭", py="shimie")
 add("丰裕地下堡", py="fengyudixiaobao")
 add("第2赛季", py="diersaiji")
 add("至暗之夜第2赛季", py="zhianzhiyeder")
+
+# ===== 补强：魔兽世界：无限（官宣 2026-11-05 全球同步，尚未开服）+ 前瞻已官宣名 =====
+# 仅收稳定官方中文专名；奇闻之境等试玩/未定稿词跳过。
+add("魔兽世界无限", "魔兽无限", "无限服", "世界之核的回响")
+add("魔兽世界无限", py="wowforever")
+add("魔兽无限", py="mishuowuxian")
+add("无限服", py="wuxianfu")
+add("世界之核的回响", py="shijiezhidehuixiang")

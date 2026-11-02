@@ -40,7 +40,7 @@ add("联盟", "部落", "中立", "人类", "矮人", "侏儒", "暗夜精灵", 
     "光铸德莱尼", "虚空精灵", "黑铁矮人", "库尔提拉斯人", "机械侏儒", "艾泽拉斯",
     "兽人", "巨魔", "牛头人", "亡灵", "血精灵", "地精", "高等塔乌伦", "夜之子",
     "玛格汉兽人", "赞达拉巨魔", "狐人", "龙希尔", "土灵", "鸦人", "纳迦", "玛苟",
-    "破碎者", "埃雷达尔", "伊利达雷")
+    "破碎者", "埃雷达尔", "伊利达雷", "天裔", "申多雷")
 
 # ===== 职业 =====
 add("战士", "圣骑士", "猎人", "盗贼", "潜行者", "牧师", "萨满祭司", "萨满", "法师",
@@ -426,10 +426,185 @@ add("丰裕地下堡", py="fengyudixiaobao")
 add("第2赛季", py="diersaiji")
 add("至暗之夜第2赛季", py="zhianzhiyeder")
 
-# ===== 补强：魔兽世界：无限（官宣 2026-11-05 全球同步，尚未开服）+ 前瞻已官宣名 =====
-# 仅收稳定官方中文专名；奇闻之境等试玩/未定稿词跳过。
-add("魔兽世界无限", "魔兽无限", "无限服", "世界之核的回响")
+# ===== 补强：魔兽世界：无限（官宣 2026-11-05 全球同步）=====
+# 来源：wow.blizzard.cn 新闻稿稳定中文专名 + 社区稳定俗称；奇闻之境等试玩/未定稿词跳过。
+# —— 产品短名 / 前瞻 ——
+add("魔兽世界无限", "魔兽无限", "无限服", "无限版", "世界之核的回响")
 add("魔兽世界无限", py="wowforever")
 add("魔兽无限", py="mishuowuxian")
 add("无限服", py="wuxianfu")
+add("无限版", py="wuxianban")
 add("世界之核的回响", py="shijiezhidehuixiang")
+
+# —— 新区域 ——
+add("泽风岛", "河林", "河林边疆", "海加尔山", "辛德拉", "暗语峡谷", "爆破引线港")
+add("泽风岛", py="zefengdao")
+add("河林", py="helin")
+add("河林边疆", py="helinbianjiang")
+add("辛德拉", py="xindela")
+add("暗语峡谷", py="anyuxiagu")
+add("爆破引线港", py="baopoyinxian")
+
+# —— 新种族 / 阵营分支 / 种族特长 ——
+add("天裔", "申多雷", "隐秘之民", "塑风者", "高阶会", "塑风者天裔", "高阶会天裔",
+    "天裔英雄礼包", "天空之墙", "踏空而行", "天穹视界", "风灵护佑", "元素洞察", "阅读魔网")
+add("天裔", py="tianyi")
+add("申多雷", py="shenduolei")
+add("隐秘之民", py="yinmizhimin")
+add("塑风者", py="sufengzhe")
+add("高阶会", py="gaojiehui")
+add("塑风者天裔", py="sufengzhetianyi")
+add("高阶会天裔", py="gaojiehuitianyi")
+add("天裔英雄礼包", py="tianyiyingxiong")
+add("天空之墙", py="tiankongzhiqiang")
+add("踏空而行", py="takongerxing")
+add("天穹视界", py="tianqiongshijie")
+add("风灵护佑", py="fenglinghuyou")
+add("元素洞察", py="yuansudongcha")
+add("阅读魔网", py="yuedumowang")
+
+# —— 九座新五人地下城（国服官宣表）——
+add("领主大厅", "洛丹伦废墟", "挖掘场", "达拉然城", "沉没之城",
+    "克罗多克要塞", "奥卡兹监狱", "黑喉要塞", "塑造者之台")
+add("领主大厅", py="lingzhudating")
+add("洛丹伦废墟", py="luodanlunfeixu")
+add("挖掘场", py="wajuechang")
+add("达拉然城", py="dalarancheng")
+add("沉没之城", py="chenmozhicheng")
+add("克罗多克要塞", py="keluoduoke")
+add("奥卡兹监狱", py="aokazijianyu")
+add("黑喉要塞", py="heihouyaosai")
+add("塑造者之台", py="suzaozhezhitai")
+
+# —— 团队副本（12/10 解锁）——
+add("深穴", "海加尔峰", "荒野之王", "龙火护符")
+add("深穴", py="shenxue")
+add("海加尔峰", py="haijiaerfeng")
+add("荒野之王", py="huangyezhiwang")
+add("龙火护符", py="longhuohufu")
+
+# —— 战场 ——
+add("暗矛群岛", "暗矛突袭者", "塞拉摩远征军")
+add("暗矛群岛", py="anmaoqundao")
+add("暗矛突袭者", py="anmaotuxizhe")
+add("塞拉摩远征军", py="sailamoyuanzheng")
+
+# —— 露营 / 睡袋 ——
+add("露营系统", "基础营火", "高级营火", "露营设施", "舒适的睡袋", "精神饱满",
+    "铺开睡袋", "混调干果", "充分休息")
+add("露营系统", py="luyingxitong")
+add("基础营火", py="jichuyinghuo")
+add("高级营火", py="gaojiyinghuo")
+add("露营设施", py="luyingsheshi")
+add("舒适的睡袋", py="shushideshuidai")
+add("精神饱满", py="jingshenbaoman")
+add("铺开睡袋", py="pukaishuidai")
+add("混调干果", py="huntiaoganguo")
+add("充分休息", py="chongfenxiuxi")
+# 专业露营设施（官宣表 skill20 名）
+add("急救包", "鱼缸", "法力之井", "磨刀石", "附魔的鲁特琴", "试剂机器人",
+    "熏香蜡烛", "营地帐篷", "营地椅子", "阵营旗帜")
+add("附魔的鲁特琴", py="fumoderuteqin")
+add("试剂机器人", py="shijijiqiren")
+add("熏香蜡烛", py="xunxianglazhu")
+add("营地帐篷", py="yingdizhangpeng")
+add("营地椅子", py="yingdiyizi")
+add("阵营旗帜", py="zhenyingqizhi")
+
+# —— 牧师：基础新技能 / 关键天赋 / 种族法术（官宣职业稿）——
+add("暗言术灭", "暗言术：灭", "联结治疗", "愈合祷言", "噬灵瘟疫", "防护恐惧结界",
+    "神圣之灵", "苦修", "圣光连祷", "暮光专注", "噬灵传染", "提早离世",
+    "新生希望", "灵魂守护", "双生戒律", "圣光之力",
+    "迷惑闪光", "应急方案", "神圣恩典", "星辰碎片", "艾露恩的赐福", "黑暗献祭")
+add("暗言术灭", py="anyanshumie")
+add("暗言术：灭", py="anyanshumie")
+add("联结治疗", py="lianjiezhiliao")
+add("愈合祷言", py="yuhedaoyan")
+add("噬灵瘟疫", py="shilingwenyi")
+add("防护恐惧结界", py="fanghukongju")
+add("神圣之灵", py="shenshengzhiling")
+add("圣光连祷", py="shengguangliandao")
+add("暮光专注", py="muguangzhuanzhu")
+add("噬灵传染", py="shilingchuanran")
+add("提早离世", py="tizaolishi")
+add("新生希望", py="xinshengxiwang")
+add("灵魂守护", py="linghunshouhu")
+add("双生戒律", py="shuangshengjielv")
+add("圣光之力", py="shengguangzhili")
+add("迷惑闪光", py="mihuoshanguang")
+add("应急方案", py="yingjifangan")
+add("神圣恩典", py="shenshengendian")
+add("星辰碎片", py="xingchensuipian")
+add("艾露恩的赐福", py="ailuendecifu")
+add("黑暗献祭", py="heianxianji")
+
+# —— 战士：官宣新增基础 / 关键天赋短名 ——
+add("乘胜追击", "穿刺打击", "战术掌握", "武器大师", "怒击", "怒火聚焦")
+add("乘胜追击", py="chengshengzhuiji")
+add("穿刺打击", py="chuancidaji")
+add("战术掌握", py="zhanshuzhangwo")
+add("武器大师", py="wuqidashi")
+add("怒击", py="nuji")
+add("怒火聚焦", py="nuhuojujiao")
+
+# —— 传承系统 ——
+add("传承系统", "传承挑战", "传承专长", "传承点数", "传承奖励", "传承天赋",
+    "专家模式", "规则集", "荣誉之地",
+    "艾泽拉斯贸易局", "杜隆塔尔补给后勤部",
+    "鬼灵熊崽", "鬼灵熊战袍", "鬼灵熊的缰绳", "铁炉堡气枪复刻版")
+add("传承系统", py="chuanchengxitong")
+add("传承挑战", py="chuanchengtiaozhan")
+add("传承专长", py="chuanchengzhuanchang")
+add("传承点数", py="chuanchengdianshu")
+add("传承奖励", py="chuanchengjiangli")
+add("传承天赋", py="chuanchengtianfu")
+add("专家模式", py="zhuanjiamoshi")
+add("规则集", py="guizeji")
+add("荣誉之地", py="rongyuzhidi")
+add("艾泽拉斯贸易局", py="aizelasimaoyiju")
+add("杜隆塔尔补给后勤部", py="dulongtaerbuji")
+add("鬼灵熊崽", py="guilingxiongzai")
+add("鬼灵熊战袍", py="guilingxiongzhanpao")
+add("鬼灵熊的缰绳", py="guilingxiongjiangsheng")
+add("铁炉堡气枪复刻版", py="tielubaoqiqiang")
+# 传承专长节点名（官宣）
+add("加班加点", "大丰收", "以物易物", "绩效奖金", "厨师长", "诱饵大师", "潜心研究",
+    "精神抖擞", "冒险刺激", "戒备森严", "野外指南", "战地急救", "才华横溢", "飞行常客",
+    "食神", "生者与死者", "无上的荣耀", "材料节约")
+add("加班加点", py="jiabanjiadian")
+add("大丰收", py="dafengshou")
+add("以物易物", py="yiwuyiwu")
+add("绩效奖金", py="jixiaojiangjin")
+add("厨师长", py="chushizhang")
+add("诱饵大师", py="youerdashi")
+add("潜心研究", py="qianxinyanjiu")
+add("精神抖擞", py="jingshendousou")
+add("冒险刺激", py="maoxianciji")
+add("戒备森严", py="jiebeisenyan")
+add("野外指南", py="yewaizhinan")
+add("战地急救", py="zhandijijiu")
+add("才华横溢", py="caihuahengyi")
+add("飞行常客", py="feixingchangke")
+add("食神", py="shishen")
+add("生者与死者", py="shengzheyusizhe")
+add("无上的荣耀", py="wushangderongyao")
+add("材料节约", py="cailiaojieyue")
+
+# —— 泽风岛 / 河林 / 海加尔 稳定地名（客户端地图 + 多源社区一致）——
+add("瓦拉纳尔", "森达尔村", "申达尔村", "法拉斯村", "阿基尔神殿", "班艾萨尔废墟",
+    "法霍德要塞", "洛格玛", "阳光林地", "暮光之帷", "污染山麓", "永恒之巅",
+    "海加尔守护者", "奥拉凯斯")
+add("瓦拉纳尔", py="walanaer")
+add("森达尔村", py="sendaercun")
+add("申达尔村", py="shendaercun")
+add("法拉斯村", py="falasicun")
+add("阿基尔神殿", py="ajiershendian")
+add("班艾萨尔废墟", py="banaisaerfeixu")
+add("法霍德要塞", py="fahuodeyaosai")
+add("洛格玛", py="luogema")
+add("阳光林地", py="yangguanglindi")
+add("暮光之帷", py="muguangzhiwei")
+add("污染山麓", py="wuranshanlu")
+add("永恒之巅", py="yonghengzhidian")
+add("海加尔守护者", py="haijiaershouhuzhe")
+add("奥拉凯斯", py="aolakaisi")

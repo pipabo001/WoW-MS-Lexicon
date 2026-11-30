@@ -608,3 +608,42 @@ add("污染山麓", py="wuranshanlu")
 add("永恒之巅", py="yonghengzhidian")
 add("海加尔守护者", py="haijiaershouhuzhe")
 add("奥拉凯斯", py="aolakaisi")
+
+# ===== 12.1.7 世界之核的回响（国服官网已官宣稳定专名） =====
+# 来源：https://wow.blizzard.cn/news/24310659/ （官方概览）
+# 国际约 2026-12-01、国服 2026-12-03 随周常上线；此前作试玩未定稿跳过，现已官宣稳定译名。
+# 主城官方用字为「多恩诺嘉尔」（词表原收「多恩诺加尔」，对照保留）。
+add("多恩诺嘉尔", "多恩诺嘉尔主城", "返回多恩诺嘉尔", "重返多恩诺嘉尔",
+    "心核隧途", "世界之核",
+    "奇闻之境", "缚银", "杜卡特币", "棘坟镇",
+    "影缚故事书", "女巫猎人的暗影装束",
+    "紊乱时间流", "时间流学识", "时间流精通", "紊乱时间流之主",
+    "永恒鹦鹉玛奇特", "玛奇特",
+    "游学探奇",
+    "万奥宝典", "万奥洞悉微粒", "逐日者万奥枢纽",
+    "强化符文", "临界质量符文",
+    "爆击力量符文", "燃烧急速符文", "精通狡诈符文", "全能勇士符文",
+    "虚空之触宝珠符文", "释放火焰符文",
+    "半人马护蹄", "种子杂交器")
+add("多恩诺嘉尔", py="duoennuojiaer")
+add("多恩诺嘉尔主城", py="duoennuojiaerzhucheng")
+add("返回多恩诺嘉尔", py="fanhuiduoennuojiaer")
+add("重返多恩诺嘉尔", py="chongfanduoennuojiaer")
+add("心核隧途", py="xinhesuitu")
+add("世界之核", py="shijiezhihe")
+add("奇闻之境", py="qiwenzhijing")
+add("缚银", py="fuyin")
+add("杜卡特币", py="dukatebi")
+add("棘坟镇", py="jifenzhen")
+add("紊乱时间流", py="wenluanshijianliu")
+add("时间流学识", py="shijianliuxueshi")
+add("时间流精通", py="shijianliujingtong")
+add("紊乱时间流之主", py="wenluanshijianliuzhizhu")
+add("永恒鹦鹉玛奇特", py="yonghengyingwumaqite")
+add("玛奇特", py="maqite")
+add("游学探奇", py="youxuetanqi")
+add("万奥宝典", py="wanabaodian")
+add("万奥洞悉微粒", py="wanadongxiweili")
+add("临界质量符文", py="linjizhiliangfuwen")
+add("半人马护蹄", py="banrenmahuati")
+add("种子杂交器", py="zhongzizajiaoqi")

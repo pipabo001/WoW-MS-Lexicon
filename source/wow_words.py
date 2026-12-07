@@ -689,3 +689,76 @@ add("英雄级奎尔萨拉斯宝物箱", py="yingxiongjikuiersalasibaowuxiang")
 add("魔巫猎人的暗影装束", py="mowulierendeanyingzhuangshu")
 add("阿塔乌特克地窟", py="atawutekediku")
 add("棘坟镇的命运", py="jifenzhendemingyun")
+
+
+# ===== 12.2 临界蚀刻（国服官网已官宣稳定专名，内容尚未上线） =====
+# 来源：国服「临界蚀刻」预览 2026-12-03 https://wow.blizzard.cn/news/24315285/index.html
+#       国服第2赛季奖励回顾与后续改动前瞻 2026-12-03 https://wow.blizzard.cn/news/24316984/index.html
+# 国际/国服现网仍为 12.1.7「世界之核的回响」。本轮只收官网预览已写明的稳定译名；
+# 测试服/数据矿未官宣细词、过短通用词、多数外观长名不入库。
+# 「钥石」沿用词表既有读音 yaoshi（不用 yue）。
+# 无限：12-02 在线修正天赋更名「明月繁星」「迷梦」https://wow.blizzard.cn/news/24315281/index.html
+add("临界蚀刻",
+    "吞噬军团",
+    "地幔穹顶", "深痕帝国", "斯雷加",
+    "齿轮堡", "诺克提纳克斯",
+    "斯雷加坚守之地", "劈崖者", "工头苏尔克", "莫诺克", "命定者斯滕瓦格",
+    "至暗之锋", "世界之魂传说", "黑暗帝国之刃",
+    "钥石典范", "心核隧途下行道",
+    "阿斯塔洛·血誓", "阿斯塔洛",
+    "校准室", "痛苦模式", "光耀悲鸣", "住宅展示",
+    "暗夜精灵圣骑士", "被遗忘者圣骑士", "暗矛巨魔圣骑士",
+    "瓦莉拉·萨古纳尔", "瓦莉拉",
+    "乌拉特克的诅咒",
+    "异闻装备", "异闻余烬", "异闻属性",
+    "时流涌动", "强效爆击", "进攻整备", "趁势收割",
+    "坚毅不屈", "精神充盈", "防御整备", "聚能结界",
+    "璀璨异闻余烬", "异闻泰坦构架", "晋升地幔石",
+    "千钧一发",
+    "明月繁星", "迷梦")
+add("临界蚀刻", py="linjieshike")
+add("吞噬军团", py="tunshijuntuan")
+add("地幔穹顶", py="dimanqiongding")
+add("深痕帝国", py="shenhendiguo")
+add("斯雷加", py="sileijia")
+add("齿轮堡", py="chilunbao")
+add("诺克提纳克斯", py="nuoketinakesi")
+add("斯雷加坚守之地", py="sileijiajianshouzhidi")
+add("劈崖者", py="piyazhe")
+add("工头苏尔克", py="gongtousuerke")
+add("莫诺克", py="monuoke")
+add("命定者斯滕瓦格", py="mingdingzhesitengwage")
+add("至暗之锋", py="zhianzhifeng")
+add("世界之魂传说", py="shijiezhihunchuanshuo")
+add("黑暗帝国之刃", py="heiandiguozhiren")
+add("钥石典范", py="yaoshidianfan")
+add("心核隧途下行道", py="xinhesuituxiaxingdao")
+add("阿斯塔洛·血誓", py="asitaluoxueshi")
+add("阿斯塔洛", py="asitaluo")
+add("校准室", py="jiaozhunshi")
+add("痛苦模式", py="tongkumoshi")
+add("光耀悲鸣", py="guangyaobeiming")
+add("住宅展示", py="zhuzhaizhanshi")
+add("暗夜精灵圣骑士", py="anyejinglingshengqishi")
+add("被遗忘者圣骑士", py="beiyiwangzheshengqishi")
+add("暗矛巨魔圣骑士", py="anmaojumoshengqishi")
+add("瓦莉拉·萨古纳尔", py="walilasagunaer")
+add("瓦莉拉", py="walila")
+add("乌拉特克的诅咒", py="wulatekedezuzhou")
+add("异闻装备", py="yiwenzhuangbei")
+add("异闻余烬", py="yiwenyujin")
+add("异闻属性", py="yiwenshuxing")
+add("时流涌动", py="shiliuyongdong")
+add("强效爆击", py="qiangxiaobaoji")
+add("进攻整备", py="jingongzhengbei")
+add("趁势收割", py="chenshishouge")
+add("坚毅不屈", py="jianyibuqu")
+add("精神充盈", py="jingshenchongying")
+add("防御整备", py="fangyuzhengbei")
+add("聚能结界", py="junengjiejie")
+add("璀璨异闻余烬", py="cuicanyiwenyujin")
+add("异闻泰坦构架", py="yiwentaitangoujia")
+add("晋升地幔石", py="jinshengdimanshi")
+add("千钧一发", py="qianjunyifa")
+add("明月繁星", py="mingyuefanxing")
+add("迷梦", py="mimeng")

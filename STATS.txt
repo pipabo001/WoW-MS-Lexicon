@@ -1,7 +1,7 @@
-wow_entries=51048
-wow_phrases=50996
-unique_pinyin=50574
-curated_entries=1852
+wow_entries=51062
+wow_phrases=51009
+unique_pinyin=50588
+curated_entries=1866
 bulk_raw_valid=49607
 bulk_entries_added=49196
 bulk_new_phrases=49190

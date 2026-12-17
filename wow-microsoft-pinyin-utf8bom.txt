@@ -1922,6 +1922,11 @@ maidiwenpifeng	1	麦迪文披风
 wuseerjiankai	1	乌瑟尔肩铠
 zhanhunfuti	1	战魂附体
 taiyangjingzhinu	1	太阳井之怒
+zhuanjiamoshiguizeji	1	专家模式规则集
+ziqiangmoshi	1	自强模式
+shusiduijue	1	殊死对决
+buxiuzhe	1	不朽者
+guduxingcunzhe	1	孤独幸存者
 abidisijiangjun	1	阿比迪斯将军
 abidisijiangjunderiji	1	阿比迪斯将军的日记
 abidisijiangjundetoulu	1	阿比迪斯将军的头颅
